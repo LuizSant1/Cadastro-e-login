@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Frijole", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.loginSite
+ {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    height: 300px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 100px;
+    padding-top: 60px;
+    background-color: rgba(164, 241, 255, 0.959);
+    box-shadow: 10px 5px 15px black;
+}
+
+input{
+    width: 300px;
+    text-align: center;
+}
+
+button{
+    width: 100px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+    border: none;
+    color: white;
+}
+
+.cadastroSite{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    height: 900px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 100px;
+    padding-top: 60px;
+    background-color: rgba(164, 241, 255, 0.959);
+    box-shadow: 10px 5px 15px black;
+}
+
+.inicial{ display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    height: 300px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 100px;
+    padding-top: 60px;
+    background-color: rgba(164, 241, 255, 0.959);
+    box-shadow: 10px 5px 15px black;
+
+}
+
+img{
+    height: 200px;
+    align-items: center;
+
+}
+
